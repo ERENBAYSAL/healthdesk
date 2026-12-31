@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'Estado del sistema',
+    'all_good' => 'Todo funciona',
+    'needs_care' => 'Algo necesita su atención',
+    'scheduler' => 'Tareas programadas',
+    'scheduler_ok' => 'En marcha, última :time',
+    'scheduler_off' => 'Detenidas. No se envían recordatorios ni correos.',
+    'queue' => 'Tareas en segundo plano',
+    'queue_ok' => 'En espera: :count',
+    'queue_failed' => 'Fallidas: :count',
+    'backup' => 'Última copia',
+    'backup_none' => 'Aún no hay copia. Se hace cada noche a las 03:30.',
+    'backup_now' => 'Hacer copia ahora',
+    'backup_done' => 'Copia creada.',
+    'backup_failed' => 'La copia falló. Detalles en el registro.',
+    'database' => 'Base de datos',
+    'errors' => 'Errores',
+    'errors_none' => 'No hay errores abiertos.',
+    'error_count' => ':count veces',
+    'error_last' => 'Última: :time',
+    'error_resolve' => 'Resuelto',
+    'error_resolved' => 'Marcado como resuelto. Se le avisará si vuelve a ocurrir.',
+];

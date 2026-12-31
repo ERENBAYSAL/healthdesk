@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'État du système',
+    'all_good' => 'Tout fonctionne',
+    'needs_care' => 'Un point demande votre attention',
+    'scheduler' => 'Tâches planifiées',
+    'scheduler_ok' => 'Actives, dernière :time',
+    'scheduler_off' => 'Arrêtées. Rappels et e-mails ne partent pas.',
+    'queue' => 'Tâches en arrière-plan',
+    'queue_ok' => 'En attente : :count',
+    'queue_failed' => 'Échecs : :count',
+    'backup' => 'Dernière sauvegarde',
+    'backup_none' => 'Pas encore de sauvegarde. Elle a lieu chaque nuit à 03h30.',
+    'backup_now' => 'Sauvegarder maintenant',
+    'backup_done' => 'Sauvegarde effectuée.',
+    'backup_failed' => 'Échec de la sauvegarde. Détails dans le journal.',
+    'database' => 'Base de données',
+    'errors' => 'Erreurs',
+    'errors_none' => 'Aucune erreur ouverte.',
+    'error_count' => ':count fois',
+    'error_last' => 'Dernière : :time',
+    'error_resolve' => 'Résolu',
+    'error_resolved' => 'Marquée comme résolue. Vous serez averti si elle revient.',
+];

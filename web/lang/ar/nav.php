@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'role_patient' => 'مريض',
+    'role_doctor' => 'طبيب',
+    'role_admin' => 'مسؤول',
+    'trash' => 'سلة المهملات',
+    'reviews' => 'التقييمات',
+    'panel' => 'اللوحة',
+    'health_profile' => 'ملفي الصحي',
+    'quick_assessment' => 'تقييم سريع',
+    'our_doctors' => 'أطباؤنا',
+    'book_appointment' => 'حجز موعد',
+    'medical_records' => 'سجلي الطبي',
+    'weekly_calendar' => 'الجدول الأسبوعي',
+    'my_availability' => 'أوقات توفري',
+    'patients' => 'المرضى',
+    'doctors' => 'الأطباء',
+    'appointments' => 'المواعيد',
+    'profile' => 'الملف الشخصي',
+    'logout' => 'تسجيل الخروج',
+    'theme_toggle' => 'المظهر الفاتح / الداكن',
+    'staff' => 'الموظفون',
+    'role_staff' => 'موظف',
+];

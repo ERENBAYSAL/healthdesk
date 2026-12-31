@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'Stato del sistema',
+    'all_good' => 'Tutto funziona',
+    'needs_care' => 'Qualcosa richiede attenzione',
+    'scheduler' => 'Attività pianificate',
+    'scheduler_ok' => 'Attive, ultima :time',
+    'scheduler_off' => 'Ferme. Promemoria ed e-mail non vengono inviati.',
+    'queue' => 'Attività in background',
+    'queue_ok' => 'In attesa: :count',
+    'queue_failed' => 'Non riuscite: :count',
+    'backup' => 'Ultimo backup',
+    'backup_none' => 'Nessun backup. Viene eseguito ogni notte alle 03:30.',
+    'backup_now' => 'Esegui backup',
+    'backup_done' => 'Backup creato.',
+    'backup_failed' => 'Backup non riuscito. Dettagli nel registro.',
+    'database' => 'Database',
+    'errors' => 'Errori',
+    'errors_none' => 'Nessun errore aperto.',
+    'error_count' => ':count volte',
+    'error_last' => 'Ultimo: :time',
+    'error_resolve' => 'Risolto',
+    'error_resolved' => 'Segnato come risolto. Sarà avvisato se si ripete.',
+];

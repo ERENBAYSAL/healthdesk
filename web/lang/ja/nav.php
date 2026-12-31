@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'role_patient' => '患者',
+    'role_doctor' => '医師',
+    'role_admin' => '管理者',
+    'trash' => 'ゴミ箱',
+    'reviews' => 'レビュー',
+    'panel' => 'ダッシュボード',
+    'health_profile' => '健康プロフィール',
+    'quick_assessment' => 'クイック評価',
+    'our_doctors' => '担当医師',
+    'book_appointment' => '予約する',
+    'medical_records' => '診療記録',
+    'weekly_calendar' => '週間カレンダー',
+    'my_availability' => '空き状況',
+    'patients' => '患者',
+    'doctors' => '医師',
+    'appointments' => '予約一覧',
+    'profile' => 'プロフィール',
+    'logout' => 'ログアウト',
+    'theme_toggle' => 'ライト / ダークテーマ',
+    'staff' => 'スタッフ',
+    'role_staff' => 'スタッフ',
+];

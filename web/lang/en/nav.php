@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'role_patient' => 'Patient',
+    'role_doctor' => 'Doctor',
+    'role_admin' => 'Admin',
+    'trash' => 'Trash',
+    'reviews' => 'Reviews',
+    'panel' => 'Dashboard',
+    'health_profile' => 'Health Profile',
+    'quick_assessment' => 'Quick Assessment',
+    'our_doctors' => 'Our Doctors',
+    'book_appointment' => 'Book Appointment',
+    'medical_records' => 'Medical Records',
+    'weekly_calendar' => 'Weekly Calendar',
+    'my_availability' => 'My Availability',
+    'patients' => 'Patients',
+    'doctors' => 'Doctors',
+    'appointments' => 'Appointments',
+    'profile' => 'Profile',
+    'logout' => 'Log Out',
+    'theme_toggle' => 'Light / dark theme',
+    'staff' => 'Staff',
+    'role_staff' => 'Staff',
+];

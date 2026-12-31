@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'role_patient' => 'Patient',
+    'role_doctor' => 'Arzt',
+    'role_admin' => 'Admin',
+    'trash' => 'Papierkorb',
+    'reviews' => 'Bewertungen',
+    'panel' => 'Übersicht',
+    'health_profile' => 'Gesundheitsprofil',
+    'quick_assessment' => 'Schnellbewertung',
+    'our_doctors' => 'Unsere Ärzte',
+    'book_appointment' => 'Termin buchen',
+    'medical_records' => 'Krankenakte',
+    'weekly_calendar' => 'Wochenkalender',
+    'my_availability' => 'Meine Verfügbarkeit',
+    'patients' => 'Patienten',
+    'doctors' => 'Ärzte',
+    'appointments' => 'Termine',
+    'profile' => 'Profil',
+    'logout' => 'Abmelden',
+    'theme_toggle' => 'Helles / dunkles Design',
+    'staff' => 'Personal',
+    'role_staff' => 'Personal',
+];

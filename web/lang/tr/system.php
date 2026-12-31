@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'Sistem Durumu',
+    'all_good' => 'Her şey yolunda',
+    'needs_care' => 'İlgilenmeniz gereken bir şey var',
+    'scheduler' => 'Zamanlanmış işler',
+    'scheduler_ok' => 'Çalışıyor, son :time',
+    'scheduler_off' => 'Çalışmıyor. Hatırlatmalar ve e-postalar gönderilmez.',
+    'queue' => 'Arka plan işleri',
+    'queue_ok' => 'Bekleyen: :count',
+    'queue_failed' => 'Başarısız: :count',
+    'backup' => 'Son yedek',
+    'backup_none' => 'Henüz yedek alınmadı. Yedek her gece 03:30\'da alınır.',
+    'backup_now' => 'Şimdi yedek al',
+    'backup_done' => 'Yedek alındı.',
+    'backup_failed' => 'Yedek alınamadı. Ayrıntı günlük dosyasında.',
+    'database' => 'Veritabanı',
+    'errors' => 'Hatalar',
+    'errors_none' => 'Açık hata yok.',
+    'error_count' => ':count kez',
+    'error_last' => 'Son: :time',
+    'error_resolve' => 'Çözüldü',
+    'error_resolved' => 'Hata çözüldü olarak işaretlendi. Tekrar olursa yeniden haber verilir.',
+];

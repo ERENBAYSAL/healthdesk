@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => '系统状态',
+    'all_good' => '一切正常',
+    'needs_care' => '有事项需要您处理',
+    'scheduler' => '定时任务',
+    'scheduler_ok' => '运行中，最近：:time',
+    'scheduler_off' => '未运行，提醒和邮件不会发送。',
+    'queue' => '后台任务',
+    'queue_ok' => '等待中：:count',
+    'queue_failed' => '失败：:count',
+    'backup' => '最近备份',
+    'backup_none' => '尚无备份，每晚03:30自动备份。',
+    'backup_now' => '立即备份',
+    'backup_done' => '备份完成。',
+    'backup_failed' => '备份失败，详情见日志。',
+    'database' => '数据库',
+    'errors' => '错误',
+    'errors_none' => '没有未处理的错误。',
+    'error_count' => ':count次',
+    'error_last' => '最近：:time',
+    'error_resolve' => '已解决',
+    'error_resolved' => '已标记为解决，若再次发生会通知您。',
+];

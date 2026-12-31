@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'حالة النظام',
+    'all_good' => 'كل شيء يعمل',
+    'needs_care' => 'هناك ما يحتاج انتباهك',
+    'scheduler' => 'المهام المجدولة',
+    'scheduler_ok' => 'تعمل، آخر مرة :time',
+    'scheduler_off' => 'متوقفة. لا تُرسل التذكيرات والرسائل.',
+    'queue' => 'مهام الخلفية',
+    'queue_ok' => 'بالانتظار: :count',
+    'queue_failed' => 'فاشلة: :count',
+    'backup' => 'آخر نسخة احتياطية',
+    'backup_none' => 'لا توجد نسخة بعد. تُنشأ كل ليلة الساعة 03:30.',
+    'backup_now' => 'نسخ احتياطي الآن',
+    'backup_done' => 'تم إنشاء النسخة.',
+    'backup_failed' => 'فشل النسخ. التفاصيل في السجل.',
+    'database' => 'قاعدة البيانات',
+    'errors' => 'الأخطاء',
+    'errors_none' => 'لا أخطاء مفتوحة.',
+    'error_count' => ':count مرة',
+    'error_last' => 'آخرها: :time',
+    'error_resolve' => 'تم الحل',
+    'error_resolved' => 'تم وضع علامة محلول. سنخبرك إذا تكرر.',
+];

@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'role_patient' => '患者',
+    'role_doctor' => '医生',
+    'role_admin' => '管理员',
+    'trash' => '回收站',
+    'reviews' => '评价',
+    'panel' => '控制面板',
+    'health_profile' => '健康档案',
+    'quick_assessment' => '快速评估',
+    'our_doctors' => '我们的医生',
+    'book_appointment' => '预约挂号',
+    'medical_records' => '病历记录',
+    'weekly_calendar' => '每周日程',
+    'my_availability' => '我的可用时间',
+    'patients' => '患者',
+    'doctors' => '医生',
+    'appointments' => '预约',
+    'profile' => '个人资料',
+    'logout' => '退出登录',
+    'theme_toggle' => '浅色 / 深色主题',
+    'staff' => '员工',
+    'role_staff' => '员工',
+];

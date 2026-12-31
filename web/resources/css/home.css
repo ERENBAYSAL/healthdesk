@@ -1,0 +1,109 @@
+/* Ana sayfa ve ayni ust menuyu kullanan herkese acik sayfalar. */
+
+body.hm {
+    --ink: #071b3b; --soft: #51648a; --page: #fff; --card: #fff; --tint: #f0f5fc; --rule: #dbe4f1; --blue: #0a5be0; --wash: #e6f0ff; --gutter: clamp(20px, 3.4vw, 48px); --edge: clamp(8px, 1.1vw, 16px);
+    background: var(--page); color: var(--ink); font-family: 'Onest', 'Inter', system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.5;
+}
+html.dark body.hm { --ink: #eaf1fc; --soft: #9fb1d0; --page: #081223; --card: #101d33; --tint: #101d33; --rule: #22324f; --blue: #2b76f5; --wash: #16305c; background: var(--page); color: var(--ink); }
+.hm :is(h1, h2, h3) { font-family: inherit; font-weight: 600; text-wrap: balance; }
+.hm :focus-visible:not(input, select, textarea) { outline: 3px solid #ffd24a; outline-offset: 3px; }
+.hm main { padding: var(--edge) var(--edge) 0; max-width: 1760px; margin-inline: auto; }
+.hm section { scroll-margin-top: 24px; }
+
+/* Giris */
+.hm-hero { position: relative; border-radius: clamp(24px, 2.6vw, 36px); color: #fff; min-height: 860px; background: radial-gradient(44% 65% at 73% 42%, #a6dcff, transparent 72%), radial-gradient(54% 70% at 8% 112%, #12b5c9, transparent 62%), linear-gradient(150deg, #08298c, #1a63f5 60%, #4fa8ff); }
+.hm-top { position: relative; z-index: 9; display: flex; align-items: center; gap: 32px; padding: 32px var(--gutter); font-weight: 500; }
+.hm-top b { font-size: 1.65rem; letter-spacing: -0.045em; font-weight: 700; }
+.hm-top nav { display: flex; gap: 32px; margin-inline: auto; }
+.hm-top :is(nav a, .hm-login):hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+.hm-tools { display: flex; align-items: center; gap: 12px; }
+.hm-tools button { background: rgba(255, 255, 255, 0.14) !important; border-color: transparent !important; color: #fff !important; box-shadow: none !important; }
+.hm-tools button:hover { background: rgba(255, 255, 255, 0.26) !important; }
+.hm-login { padding: 8px; white-space: nowrap; }
+.hm-book { background: #fff; color: #0a3aa8; padding: 14px 24px; border-radius: 14px; font-weight: 600; white-space: nowrap; transition: background 0.15s; } .hm-book:hover { background: #dce9ff; }
+.hm-copy { position: relative; z-index: 3; padding: clamp(28px, 3.6vw, 60px) var(--gutter) 0; width: 47%; }
+.hm-copy h1 { font-size: clamp(2.7rem, 6.5vw, 5.9rem); line-height: 1; letter-spacing: -0.06em; text-wrap: wrap; } .hm-copy h1 span { display: block; } html[lang="ru"] .hm-copy h1 { font-size: clamp(2.3rem, 5vw, 4.5rem); } html[lang="tr"] .hm-copy h1 span:first-child { max-width: 5.6em; } .hm-copy h1 span + span { white-space: nowrap; }
+.hm-copy p { margin-top: 36px; max-width: 420px; font-size: 1.3rem; color: #dcebff; }
+.hm-team { position: absolute; z-index: 1; inset: 0; overflow: hidden; border-radius: inherit; pointer-events: none; }
+.hm-team div { position: absolute; top: 0; bottom: 0; right: 0; width: 58%; max-width: 880px; transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.hm-team img { position: absolute; max-width: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 13%, #000 87%, transparent); mask-image: linear-gradient(90deg, transparent, #000 13%, #000 87%, transparent); transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+/* Uc doktor: konumlar kapsayicinin genisligine gore oranli */
+.hm-d1 { left: 0; width: 63%; top: 152px; transform: translate(calc(var(--mx, 0) * -6px), calc(var(--my, 0) * -3px)); }
+.hm-d2 { left: 17%; width: 66.5%; top: 92px; transform: translate(calc(var(--mx, 0) * -11px), calc(var(--my, 0) * -5px)); }
+.hm-d3 { left: 48.5%; width: 50.5%; top: 226px; transform: translate(calc(var(--mx, 0) * -18px), calc(var(--my, 0) * -8px)); }
+
+/* Doktor veya bolum arama */
+.hm-find { position: relative; z-index: 6; display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 48px; margin: -196px var(--gutter) 0; padding: 42px; border-radius: 30px; background: var(--card); box-shadow: 0 40px 90px -30px rgba(4, 24, 90, 0.42), 0 0 0 1px rgba(7, 27, 59, 0.06); }
+html.dark .hm-find { box-shadow: 0 40px 90px -30px #000, 0 0 0 1px var(--rule); }
+.hm-find h2 { font-size: clamp(1.6rem, 2.5vw, 2.25rem); letter-spacing: -0.045em; line-height: 1.1; }
+.hm-find form { display: flex; align-items: center; gap: 14px; margin-top: 24px; height: 76px; padding-inline: 24px 10px; border-radius: 20px; background: var(--tint); } html.dark .hm-find form { background: #0a1527; }
+.hm-find form:focus-within { box-shadow: 0 0 0 3px var(--blue); } .hm-find form svg { flex: none; color: var(--soft); }
+.hm-find input { flex: 1; min-width: 0; height: 100%; border: 0 !important; background: none !important; color: var(--ink) !important; font-size: 1.2rem; padding: 0; box-shadow: none !important; outline: none !important; } .hm-find input::placeholder { color: var(--soft); opacity: 1; }
+.hm-find form button { padding: 15px 32px; border-radius: 14px; background: var(--blue); color: #fff; font-weight: 600; transition: filter 0.15s; } .hm-find form button:hover { filter: brightness(1.12); }
+.hm-chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 20px; } .hm-chips a { padding: 9px 17px; border: 1.5px solid var(--rule); border-radius: 12px; font-weight: 500; transition: background 0.15s, border-color 0.15s; } .hm-chips a:hover { background: var(--wash); border-color: var(--blue); }
+.hm-info { display: grid; align-content: space-between; gap: 18px; padding-inline-start: 44px; border-inline-start: 1px solid var(--rule); } .hm-info li { display: flex; align-items: center; gap: 18px; }
+.hm-info i { display: grid; place-items: center; flex: none; width: 54px; height: 54px; border-radius: 16px; background: var(--wash); color: var(--blue); } html.dark .hm-info i { color: #8fbcff; }
+.hm-info b { display: block; font-size: 1.2rem; line-height: 1.25; letter-spacing: -0.02em; font-weight: 600; } .hm-info bdi { white-space: nowrap; } .hm-info span span { color: var(--soft); }
+
+/* Bolum basliklari */
+.hm-head { display: grid; grid-template-columns: 1.6fr 1fr; align-items: end; gap: 32px; padding: clamp(72px, 8vw, 116px) var(--gutter) 44px; }
+.hm h2.hm-title { font-size: clamp(2.2rem, 4.3vw, 4.1rem); line-height: 1.02; letter-spacing: -0.055em; max-width: 13ch; } .hm h2.hm-lines { max-width: none; white-space: pre-line; }
+.hm-head p { justify-self: end; max-width: 400px; font-size: 1.2rem; color: var(--soft); } .hm-head p a { display: inline-block; margin-top: 10px; color: var(--blue); font-weight: 600; } html.dark .hm-head p a { color: #8fbcff; } .hm-head p a:hover { text-decoration: underline; text-underline-offset: 5px; }
+
+.hm-doctors { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.hm-doctors a { position: relative; height: clamp(400px, 34.5vw, 560px); border-radius: 28px; overflow: hidden; } .hm-doctors a::after { content: ''; position: absolute; inset: 55% 0 0; background: linear-gradient(transparent, rgba(5, 22, 66, 0.85)); }
+.hm-doctors .hd-portrait { position: absolute; inset: 0; }
+.hm-doctors a > span:last-child { position: absolute; z-index: 2; inset-inline: 24px; bottom: 22px; color: #fff; font-size: 1.5rem; font-weight: 600; letter-spacing: -0.03em; line-height: 1.2; } .hm-doctors small { display: block; font-size: 1rem; font-weight: 400; letter-spacing: 0; color: #dbe7ff; }
+
+.hm-departments { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.hm-departments a { position: relative; min-height: 150px; padding: 24px; border-radius: 26px; background: var(--tint); font-size: 1.28rem; font-weight: 600; letter-spacing: -0.03em; line-height: 1.14; transition: background 0.15s; } .hm-departments a:hover { background: var(--wash); }
+.hm-departments span { display: block; max-width: calc(100% - 40px); } .hm-departments small { display: block; margin-top: 6px; font-size: 1rem; font-weight: 400; letter-spacing: 0; color: var(--soft); }
+.hm-departments img { position: absolute; inset-inline-end: 16px; bottom: 16px; width: 74px; height: 74px; object-fit: cover; mix-blend-mode: multiply; filter: brightness(1.07) contrast(1.05); } html.dark .hm-departments img { mix-blend-mode: normal; border-radius: 18px; filter: none; }
+
+/* Hasta rehberi */
+.hm-guide { padding-inline: var(--gutter); } .hm-guide details { border-top: 1px solid var(--rule); } .hm-guide details:last-child { border-bottom: 1px solid var(--rule); }
+.hm-guide summary { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 24px 0; cursor: pointer; list-style: none; font-size: 1.35rem; font-weight: 600; letter-spacing: -0.025em; line-height: 1.25; } .hm-guide summary::-webkit-details-marker { display: none; } .hm-guide summary svg { flex: none; color: var(--blue); transition: transform 0.2s; } .hm-guide details[open] summary svg { transform: rotate(45deg); } .hm-guide details p { max-width: 720px; padding-bottom: 26px; color: var(--soft); font-size: 1.1rem; }
+
+.hm-about { margin: clamp(72px, 8vw, 110px) var(--edge) 0; padding: 92px var(--gutter) 40px; border-radius: 36px 36px 0 0; background: #071b3b; color: #fff; } html.dark .hm-about { background: #0f2143; }
+.hm-about > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px; } .hm-about h3 { font-size: clamp(1.6rem, 2.4vw, 2.15rem); line-height: 1.06; letter-spacing: -0.045em; } .hm-about p { margin-top: 16px; color: #a9bbda; }
+.hm-foot { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 84px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, 0.14); font-size: 0.98rem; color: #a9bbda; } .hm-foot a:hover { color: #fff; text-decoration: underline; }
+
+[dir='rtl'] .hm-team { transform: scaleX(-1); }
+
+@media (max-width: 1240px) { .hm-find { grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; padding: 34px; } .hm-info { padding-inline-start: 30px; } .hm-top nav { gap: 22px; } .hm-d1 { top: 210px; } .hm-d2 { top: 160px; } .hm-d3 { top: 275px; } }
+@media (max-width: 1080px) { .hm-top nav { display: none; } .hm-tools { margin-inline-start: auto; } .hm-doctors, .hm-departments { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hm-doctors a { height: 56vw; max-height: 560px; } }
+@media (max-width: 860px) {
+    .hm-hero { min-height: 0; padding-bottom: calc(84vw + 60px); } .hm-copy { width: auto; } .hm-copy p { margin-top: 20px; font-size: 1.12rem; }
+    .hm-team div { width: 100%; top: auto; bottom: 0; height: calc(84vw + 70px); max-width: none; } .hm-d1 { left: -3%; top: 9vw; } .hm-d2 { top: 0; } .hm-d3 { top: 16vw; }
+    .hm-find { grid-template-columns: minmax(0, 1fr); margin-top: -64px; } .hm-info { border: 0; border-top: 1px solid var(--rule); padding: 24px 0 0; }
+    .hm-head { grid-template-columns: minmax(0, 1fr); gap: 16px; padding-bottom: 28px; } .hm-head p { justify-self: start; } .hm-about > div { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+}
+@media (max-width: 560px) {
+    .hm-top { padding-block: 18px; gap: 10px; } .hm-top b { font-size: 1.35rem; } .hm-tools { gap: 7px; } .hm-login { display: none; } .hm-book { padding: 11px 15px; font-size: 0.95rem; }
+    .hm-find { margin-inline: 12px; padding: 24px 20px; } .hm-find form { height: 62px; padding-inline: 16px 7px; gap: 10px; } .hm-find input { font-size: 1rem; } .hm-find form button { padding: 12px 18px; }
+    .hm-doctors { gap: 10px; } .hm-doctors a { height: 72vw; border-radius: 22px; } .hm-doctors a > span:last-child { inset-inline: 14px; bottom: 14px; font-size: 1.08rem; } .hm-doctors small { font-size: 0.88rem; }
+    .hm-departments { gap: 10px; } .hm-departments a { padding: 16px; min-height: 164px; font-size: 1.06rem; border-radius: 22px; } .hm-departments span { max-width: none; } .hm-departments img { width: 58px; height: 58px; } .hm-about { padding-top: 60px; }
+}
+@media (prefers-reduced-motion: reduce) { .hm *, .hm *::after { transition: none !important; } .hm-team img { transform: none; } }
+
+/* Doktorlar ve yasal sayfalar: ayni mavi zemin, daha kisa */
+.hm-band { min-height: 0; padding-bottom: clamp(40px, 5vw, 72px); overflow: hidden; }
+.hm-band h1 { padding: clamp(28px, 4vw, 64px) var(--gutter) 0; font-size: clamp(2.5rem, 5.6vw, 5.2rem); line-height: 1; letter-spacing: -0.055em; font-weight: 600; max-width: 14ch; position: relative; z-index: 2; }
+.hm-band > p { position: relative; z-index: 2; padding: 22px var(--gutter) 0; max-width: 620px; font-size: 1.2rem; color: #dcebff; }
+.hm-bar { position: relative; z-index: 6; display: flex; flex-wrap: wrap; gap: 12px; margin: -34px var(--gutter) 0; padding: 14px; border-radius: 26px; background: var(--card); box-shadow: 0 30px 70px -30px rgba(4, 24, 90, 0.42), 0 0 0 1px rgba(7, 27, 59, 0.06); } html.dark .hm-bar { box-shadow: 0 0 0 1px var(--rule); }
+.hm-bar :is(input, select) { height: 58px; border: 0 !important; border-radius: 16px; background-color: var(--tint) !important; color: var(--ink) !important; font-size: 1.05rem; padding-inline: 20px; } html.dark .hm-bar :is(input, select) { background-color: #0a1527 !important; } .hm-bar input { flex: 1 1 260px; min-width: 0; } .hm-bar select { flex: 0 1 300px; min-width: 0; padding-inline-end: 40px; }
+.hm-bar button { flex: none; height: 58px; padding-inline: 34px; border-radius: 16px; background: var(--blue); color: #fff; font-weight: 600; } .hm-bar button:hover { filter: brightness(1.12); }
+.hm-list { padding: 40px 0 clamp(64px, 7vw, 100px); }
+.hm-text { max-width: 820px; margin-inline: auto; padding: clamp(48px, 6vw, 84px) var(--gutter); } .hm-text > p { color: var(--soft); font-size: 1.15rem; } .hm-text article { margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--rule); } .hm-text h2 { font-size: 1.6rem; letter-spacing: -0.035em; line-height: 1.2; } .hm-text article p { margin-top: 12px; color: var(--soft); }
+.hm-slim { padding-top: 34px; margin-top: 0; } .hm-slim .hm-foot { margin-top: 0; padding-top: 0; border: 0; }
+.hm-side { flex-direction: column; position: sticky; top: 16px; align-self: flex-start; height: calc(100vh - 32px); min-height: 560px; }
+.hm-side h2 { font-size: clamp(2.4rem, min(4.4vw, 7.4vh), 4.4rem); }
+.hm-side .hm-team { position: relative; inset: auto; flex: 1 1 0; min-height: 0; margin-top: 20px; container-type: size; border-radius: 0 0 36px 36px; }
+/* Yuzler yazinin hemen altindan baslar; kisa ekranda grup kuculur, omuzlar hep gorunur. */
+.hm-side .hm-team div { --w: min(100cqw, 128cqh); top: auto; right: auto; left: calc((100cqw - var(--w)) / 2); width: var(--w); max-width: none; height: min(100cqh, calc(var(--w) * 0.86)); }
+.hm-side .hm-d1 { left: 1%; top: calc(var(--w) * 0.05); width: 58%; } .hm-side .hm-d2 { left: 19%; top: calc(var(--w) * -0.04); width: 61%; } .hm-side .hm-d3 { left: 50%; top: calc(var(--w) * 0.15); width: 48%; }
+.hm-band--legal h1 { font-size: clamp(2.2rem, 4.4vw, 4rem); max-width: 22ch; }
+
+/* Dar telefonlar ve dokunmatik ekran */
+@media (max-width: 560px) { .hm-bar select { flex: 1 1 100%; width: 100%; } }
+@media (max-width: 359px) { .hm-top { padding-inline: 12px; gap: 6px; } .hm-top b { font-size: 1.05rem; } .hm-tools { gap: 4px; } .hm-tools > * { flex-shrink: 0; } .hm-tools button { padding-inline: 10px !important; } .hm-book { padding: 10px 9px; font-size: 0.8rem; } }

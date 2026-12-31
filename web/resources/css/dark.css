@@ -1,0 +1,210 @@
+/*
+ * Koyu tema. <html class="dark"> iken gecerlidir; secimi resources/views/components/seo.blade.php baslatir,
+ * x-theme-toggle degistirir. Her sayfaya dark: sinifi yazmak yerine kullanilan renk siniflari burada topluca eslenir.
+ * Renkli zemin ustunde beyaz kalmasi gereken ogelere "hd-keep-light" sinifi verilir.
+ */
+html.dark {
+    color-scheme: dark;
+    --hd-page: #081223;
+    --hd-surface: #101d33;
+    --hd-raised: #1a2b49;
+    --hd-line: rgba(140, 170, 225, 0.16);
+    --hd-line-strong: rgba(140, 170, 225, 0.32);
+    --hd-ink: #eaf1fc;
+    --hd-soft: #c5d3ea;
+    --hd-muted: #9fb1d0;
+    --hd-faint: #8094b8;
+    background-color: var(--hd-page);
+}
+
+html.dark body,
+html.dark body.bg-white:not(.hd-keep-light),
+html.dark .bg-\[\#f4f7fb\] { background-color: var(--hd-page); color: var(--hd-ink); }
+
+/* Zeminler */
+html.dark .bg-white:not(.hd-keep-light),
+html.dark .hd-card,
+html.dark .hd-stat,
+html.dark .hd-record { background-color: var(--hd-surface); }
+html.dark .bg-white\/80 { background-color: rgba(8, 18, 35, 0.82); }
+html.dark .bg-white\/90 { background-color: rgba(16, 29, 51, 0.92); }
+html.dark .bg-slate-50,
+html.dark .bg-gray-50,
+html.dark .bg-\[\#f7f8fa\] { background-color: #0c182c; }
+html.dark .bg-slate-100,
+html.dark .bg-gray-100,
+html.dark .bg-slate-200,
+html.dark .bg-gray-200,
+html.dark .bg-navy-50,
+html.dark .bg-navy-100 { background-color: var(--hd-raised); }
+html.dark .bg-navy-900 { background-color: #1f3a6b; }
+html.dark .hover\:bg-slate-50:hover,
+html.dark .hover\:bg-gray-50:hover,
+html.dark .hover\:bg-gray-100:hover,
+html.dark .hover\:bg-navy-50:hover,
+html.dark .hd-btn-secondary:hover,
+html.dark .hd-btn-sm--neutral:hover,
+html.dark .hd-btn-sm--confirm:hover { background-color: #20345a; }
+html.dark .hover\:bg-navy-800:hover { background-color: #2a4a84; }
+
+/* Yazilar */
+html.dark .text-navy-900:not(.hd-keep-light),
+html.dark .text-navy-800,
+html.dark .text-gray-900,
+html.dark .hover\:text-navy-900:hover,
+html.dark .hover\:text-gray-800:hover,
+html.dark .hd-page-title,
+html.dark .hd-card-title,
+html.dark .hd-stat-value { color: var(--hd-ink); }
+html.dark .text-navy-700,
+html.dark .text-slate-700,
+html.dark .text-gray-700,
+html.dark .hover\:text-navy-700:hover,
+html.dark .group:hover .group-hover\:text-navy-700,
+html.dark .hd-label { color: var(--hd-soft); }
+html.dark .text-slate-600,
+html.dark .text-gray-600,
+html.dark .text-slate-500,
+html.dark .text-gray-500,
+html.dark .hd-stat-label { color: var(--hd-muted); }
+html.dark .text-slate-400,
+html.dark .text-gray-400 { color: var(--hd-faint); }
+html.dark .text-gray-300,
+html.dark main .text-slate-300 { color: #566b82; }
+
+/* Kenarliklar */
+html.dark .border-white { border-color: var(--hd-raised); }
+html.dark .ring-white { --tw-ring-color: var(--hd-surface); }
+html.dark :is(.border-gray-100, .border-slate-100, .border-gray-200, .border-slate-200, .border-slate-200\/60, .border-slate-200\/70),
+html.dark .hd-card,
+html.dark .hd-card-header,
+html.dark .hd-stat { border-color: var(--hd-line); }
+html.dark .hd-record { border-color: var(--hd-line); }
+html.dark :is(.border-gray-300, .border-slate-300, .hover\:border-slate-300:hover, .hover\:border-gray-300:hover, .hover\:border-navy-700:hover) { border-color: var(--hd-line-strong); }
+html.dark .hover\:border-teal-300:hover { border-color: #2b76f5; }
+html.dark .border-l-navy-700 { border-left-color: #5b9bd5; }
+
+/* Bilgi renkleri */
+html.dark .bg-teal-50,
+html.dark .group:hover .group-hover\:bg-teal-100 { background-color: rgba(74, 143, 255, 0.13); }
+html.dark :is(.text-teal-600, .text-teal-700, .hd-eyebrow, .hover\:text-teal-600:hover) { color: #8fbcff; }
+html.dark .hover\:text-teal-900:hover { color: #c3dbff; }
+html.dark .border-teal-200 { border-color: rgba(74, 143, 255, 0.35); }
+html.dark .bg-emerald-50 { background-color: rgba(52, 211, 153, 0.13); }
+html.dark :is(.text-emerald-700, .text-emerald-800, .text-emerald-900, .text-green-600) { color: #6ee7b7; }
+html.dark .border-emerald-200 { border-color: rgba(52, 211, 153, 0.35); }
+html.dark .bg-amber-50 { background-color: rgba(251, 191, 36, 0.12); }
+html.dark :is(.text-amber-700, .text-amber-800, .text-amber-900) { color: #fcd34d; }
+html.dark .border-amber-200 { border-color: rgba(251, 191, 36, 0.35); }
+html.dark :is(.bg-red-50, .bg-red-100, .hover\:bg-red-50:hover) { background-color: rgba(248, 113, 113, 0.13); }
+html.dark :is(.text-red-600, .text-red-700, .text-red-800, .text-red-900, .hover\:text-red-600:hover) { color: #fca5a5; }
+html.dark :is(.border-red-200, .border-red-300) { border-color: rgba(248, 113, 113, 0.38); }
+html.dark .bg-orange-50 { background-color: rgba(251, 146, 60, 0.13); }
+html.dark .text-orange-800 { color: #fdba74; }
+html.dark .border-orange-200 { border-color: rgba(251, 146, 60, 0.35); }
+html.dark .bg-sky-50 { background-color: rgba(56, 189, 248, 0.13); }
+html.dark :is(.text-sky-700, .text-sky-800, .text-sky-900) { color: #7dd3fc; }
+html.dark .border-sky-200 { border-color: rgba(56, 189, 248, 0.35); }
+
+html.dark .hd-badge--pending { color: #fcd34d; background-color: rgba(251, 191, 36, 0.12); border-color: rgba(251, 191, 36, 0.35); }
+html.dark .hd-badge--confirmed { color: #a9cdf0; background-color: rgba(91, 155, 213, 0.15); border-color: rgba(91, 155, 213, 0.4); }
+html.dark .hd-badge--completed { color: #6ee7b7; background-color: rgba(52, 211, 153, 0.13); border-color: rgba(52, 211, 153, 0.35); }
+html.dark .hd-badge--cancelled { color: #fca5a5; background-color: rgba(248, 113, 113, 0.13); border-color: rgba(248, 113, 113, 0.38); }
+html.dark .hd-badge--no_show { color: #fdba74; background-color: rgba(251, 146, 60, 0.13); border-color: rgba(251, 146, 60, 0.35); }
+
+/* Dugmeler, form alanlari, tablo */
+html.dark .hd-btn-secondary { color: var(--hd-ink); background-color: var(--hd-raised); border-color: var(--hd-line-strong); }
+html.dark .hd-btn-sm--neutral { color: var(--hd-soft); border-color: var(--hd-line-strong); }
+html.dark .hd-btn-sm--confirm { color: #a9cdf0; border-color: rgba(91, 155, 213, 0.45); }
+html.dark .hd-btn-sm--success { color: #6ee7b7; border-color: rgba(52, 211, 153, 0.4); }
+html.dark .hd-btn-sm--success:hover { background-color: rgba(52, 211, 153, 0.13); }
+html.dark .hd-btn-sm--danger { color: #fca5a5; border-color: rgba(248, 113, 113, 0.4); }
+html.dark .hd-btn-sm--danger:hover { background-color: rgba(248, 113, 113, 0.13); }
+html.dark :is(input:not([type='checkbox'], [type='radio'], [type='range'], [type='submit'], [type='button']), select, textarea) {
+    color: var(--hd-ink);
+    background-color: #0a1527;
+    border-color: var(--hd-line-strong);
+}
+html.dark :is(input, textarea)::placeholder { color: var(--hd-faint); }
+html.dark :is(input[type='checkbox'], input[type='radio']):not(:checked) { background-color: #0a1527; border-color: var(--hd-faint); }
+html.dark .hd-table th { color: var(--hd-muted); border-color: var(--hd-line); }
+html.dark .hd-table td { border-color: var(--hd-line); }
+html.dark .hd-table tbody tr:hover { background-color: rgba(148, 175, 205, 0.06); }
+html.dark .shadow-soft,
+html.dark .hd-card,
+html.dark .hd-stat { box-shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.6); }
+
+/* Ana sayfa: donusumlu bolumler kartlardan ayrissin, baslik gecisi koyu zeminde okunsun */
+html.dark section.bg-slate-50 { background-color: #0c182c; }
+html.dark .hd-hero-accent { background-image: linear-gradient(90deg, #8fbcff, #60a5fa) !important; }
+
+/* Satir ici koyu renkle verilmis degerler */
+html.dark .hd-stat-value[style*='color'] { color: #6ee7b7 !important; }
+html.dark .hd-stat-value[style*='b45309'],
+html.dark span[style^='color:#92400e'],
+html.dark p[style*='color:#b45309'] { color: #fcd34d !important; }
+html.dark span[style^='color:#991b1b'] { color: #fca5a5 !important; }
+html.dark span[style^='color:#065f46'] { color: #6ee7b7 !important; }
+
+/* Panel iskeleti */
+html.dark .hd-topbar { background-color: rgba(8, 18, 35, 0.86); }
+html.dark .hd-date { color: #8fbcff; background-color: rgba(74, 143, 255, 0.12); }
+html.dark .hd-date strong { color: var(--hd-ink); }
+html.dark .hd-date--past { color: var(--hd-muted); background-color: var(--hd-raised); }
+html.dark .hd-term { color: var(--hd-muted); }
+html.dark .hd-tabs { background-color: #0a1527; }
+html.dark .hd-tab { color: var(--hd-muted); }
+html.dark .hd-tab[aria-selected='true'] { color: var(--hd-ink); background-color: var(--hd-raised); }
+html.dark select.hd-select-on-dark { background-color: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.2); }
+html.dark select.hd-select-on-dark option { color: var(--hd-ink); background-color: var(--hd-surface); }
+html.dark .hd-slot { background-color: var(--hd-raised); }
+html.dark .hd-slot--confirmed { background-color: rgba(74, 143, 255, 0.13); }
+html.dark .hd-slot--completed { background-color: rgba(52, 211, 153, 0.13); }
+html.dark .hd-slot--pending { background-color: rgba(251, 191, 36, 0.12); }
+html.dark .hd-slot--cancelled { background-color: rgba(248, 113, 113, 0.13); }
+html.dark .bg-slate-900\/60 { background-color: rgba(3, 8, 15, 0.72); }
+html.dark .ring-\[\#f4f7fb\] { --tw-ring-color: var(--hd-page); }
+html.dark .before\:bg-slate-200::before { background-color: var(--hd-raised); }
+html.dark :is(.divide-slate-100 > :not([hidden]) ~ :not([hidden])) { border-color: var(--hd-line); }
+html.dark .hd-card.bg-slate-100 { background-color: var(--hd-line); }
+html.dark .hd-art { filter: brightness(0.82); }
+html.dark .hd-series-1 { color: #4a8fff; }
+html.dark .hd-series-2 { color: #d9713c; }
+html.dark .hd-chart-grid { stroke: var(--hd-line); }
+html.dark .hd-chart-dot { box-shadow: 0 0 0 2px var(--hd-surface); }
+html.dark .hd-switch-off { background-color: #4b5f76; }
+html.dark .hd-range::-webkit-slider-runnable-track { background: linear-gradient(90deg, #4a8fff var(--fill, 50%), var(--hd-raised) var(--fill, 50%)); }
+html.dark .hd-range::-moz-range-track { background: linear-gradient(90deg, #4a8fff var(--fill, 50%), var(--hd-raised) var(--fill, 50%)); }
+html.dark .hd-card.hd-picked { border-color: #4a8fff; background-color: rgba(74, 143, 255, 0.14); }
+html.dark .hd-card.hd-answered { border-color: rgba(74, 143, 255, 0.55); }
+html.dark .hd-btn-primary:not(.hd-passport *), html.dark .bg-teal-600 { background-color: #2b76f5; }
+html.dark .bg-\[\#f3f7fd\] { background-color: var(--hd-page); }
+
+/* Yonetici: disa aktarma, hasta dosyasi, izin takvimi */
+html.dark .hd-export { background: #15233d; border-color: #25375a; }
+html.dark .hd-export a:hover, html.dark .hd-pick:hover { background: #1c2e4e; }
+html.dark :is(.hd-export, .hd-pick, .hd-visit) strong, html.dark .hd-visit time { color: #f1f6ff; }
+html.dark :is(.hd-export, .hd-pick, .hd-visit) small { color: #93a5c4; }
+html.dark .hd-visit { border-color: #1e2f4d; }
+html.dark .hd-visit.is-next time { color: #7fb0ff; }
+html.dark .hd-round { background: #1c2e4e; color: #a9c8ff; }
+html.dark .hd-day { background: #16253f; color: #f1f6ff; }
+html.dark .hd-day.is-closed { background: #111d33; }
+html.dark .hd-day.is-holiday { background: #3a2b12; }
+html.dark .hd-day.is-picked { background: #2b76f5; }
+html.dark :is(.hd-month-name, .hd-day-top small, .hd-day-more) { color: #93a5c4; }
+html.dark .hd-day.is-picked small { color: #fff; }
+@media (min-width: 1024px) { html.dark .hd-pick[aria-pressed='true'] { background: #1d3a6e; } }
+@media (max-width: 1023px) { html.dark .hd-sheet.is-open { background: #081223; } }
+
+/* Hastanin randevu ekrani */
+html.dark .hd-book-title, html.dark .hd-doc strong { color: #f1f6ff; }
+html.dark :is(.hd-person, .hd-spec, .hd-doc, .hd-timeb, .hd-dayb) { background: #16253f; color: #f1f6ff; }
+html.dark :is(.hd-spec, .hd-doc):hover, html.dark :is(.hd-timeb, .hd-dayb):not(:disabled):hover { background: #1d3052; }
+html.dark :is(.hd-timeb, .hd-dayb):disabled { background: transparent; color: #5a6d8e; }
+html.dark .hd-spec small { color: #93a5c4; }
+html.dark :is(.hd-doc, .hd-dayb) small { color: #7fb0ff; }
+html.dark .hd-dayb:disabled small { color: inherit; }
+html.dark .hd-doc[aria-pressed='true'] { background: #1d3a6e; outline-color: #2b76f5; }
+html.dark :is(.hd-spec, .hd-timeb, .hd-dayb)[aria-pressed='true'], html.dark :is(.hd-spec, .hd-timeb, .hd-dayb)[aria-pressed='true']:not(:disabled):hover, html.dark .hd-person[aria-current] { background: #2b76f5; color: #fff; }
+html.dark :is(.hd-spec, .hd-dayb)[aria-pressed='true'] small { color: #fff; }

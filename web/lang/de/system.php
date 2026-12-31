@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'Systemstatus',
+    'all_good' => 'Alles in Ordnung',
+    'needs_care' => 'Etwas braucht Ihre Aufmerksamkeit',
+    'scheduler' => 'Geplante Aufgaben',
+    'scheduler_ok' => 'Läuft, zuletzt :time',
+    'scheduler_off' => 'Läuft nicht. Erinnerungen und E-Mails werden nicht gesendet.',
+    'queue' => 'Hintergrundaufgaben',
+    'queue_ok' => 'Wartend: :count',
+    'queue_failed' => 'Fehlgeschlagen: :count',
+    'backup' => 'Letzte Sicherung',
+    'backup_none' => 'Noch keine Sicherung. Sie läuft nachts um 03:30.',
+    'backup_now' => 'Jetzt sichern',
+    'backup_done' => 'Sicherung erstellt.',
+    'backup_failed' => 'Sicherung fehlgeschlagen. Details im Protokoll.',
+    'database' => 'Datenbank',
+    'errors' => 'Fehler',
+    'errors_none' => 'Keine offenen Fehler.',
+    'error_count' => ':count-mal',
+    'error_last' => 'Zuletzt: :time',
+    'error_resolve' => 'Erledigt',
+    'error_resolved' => 'Als erledigt markiert. Bei erneutem Auftreten werden Sie informiert.',
+];

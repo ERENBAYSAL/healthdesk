@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'System Status',
+    'all_good' => 'Everything is working',
+    'needs_care' => 'Something needs your attention',
+    'scheduler' => 'Scheduled jobs',
+    'scheduler_ok' => 'Running, last :time',
+    'scheduler_off' => 'Not running. Reminders and e-mails are not sent.',
+    'queue' => 'Background jobs',
+    'queue_ok' => 'Waiting: :count',
+    'queue_failed' => 'Failed: :count',
+    'backup' => 'Last backup',
+    'backup_none' => 'No backup yet. Backups run nightly at 03:30.',
+    'backup_now' => 'Back up now',
+    'backup_done' => 'Backup created.',
+    'backup_failed' => 'Backup failed. Details are in the log file.',
+    'database' => 'Database',
+    'errors' => 'Errors',
+    'errors_none' => 'No open errors.',
+    'error_count' => ':count times',
+    'error_last' => 'Last: :time',
+    'error_resolve' => 'Resolved',
+    'error_resolved' => 'Marked as resolved. You will be told if it happens again.',
+];

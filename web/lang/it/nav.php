@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'role_patient' => 'Paziente',
+    'role_doctor' => 'Medico',
+    'role_admin' => 'Admin',
+    'trash' => 'Cestino',
+    'reviews' => 'Recensioni',
+    'panel' => 'Pannello',
+    'health_profile' => 'Profilo Sanitario',
+    'quick_assessment' => 'Valutazione Rapida',
+    'our_doctors' => 'I Nostri Medici',
+    'book_appointment' => 'Prenota Appuntamento',
+    'medical_records' => 'Cartella Clinica',
+    'weekly_calendar' => 'Calendario Settimanale',
+    'my_availability' => 'La Mia Disponibilità',
+    'patients' => 'Pazienti',
+    'doctors' => 'Medici',
+    'appointments' => 'Appuntamenti',
+    'profile' => 'Profilo',
+    'logout' => 'Disconnetti',
+    'theme_toggle' => 'Tema chiaro / scuro',
+    'staff' => 'Personale',
+    'role_staff' => 'Personale',
+];

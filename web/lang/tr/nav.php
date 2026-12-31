@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'role_patient' => 'Hasta',
+    'role_doctor' => 'Doktor',
+    'role_admin' => 'Admin',
+    'trash' => 'Silinenler',
+    'reviews' => 'Değerlendirmeler',
+    'panel' => 'Panel',
+    'health_profile' => 'Sağlık Profilim',
+    'quick_assessment' => 'Hızlı Değerlendirme',
+    'our_doctors' => 'Doktorlarımız',
+    'book_appointment' => 'Randevu Al',
+    'medical_records' => 'Tıbbi Geçmişim',
+    'weekly_calendar' => 'Haftalık Takvim',
+    'my_availability' => 'Müsaitliğim',
+    'patients' => 'Hastalar',
+    'doctors' => 'Doktorlar',
+    'appointments' => 'Randevular',
+    'profile' => 'Profil',
+    'logout' => 'Çıkış Yap',
+    'theme_toggle' => 'Açık / koyu tema',
+    'staff' => 'Personel',
+    'role_staff' => 'Personel',
+];

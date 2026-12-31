@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'システムの状態',
+    'all_good' => 'すべて正常です',
+    'needs_care' => '確認が必要な項目があります',
+    'scheduler' => '定期処理',
+    'scheduler_ok' => '稼働中、最終：:time',
+    'scheduler_off' => '停止中。通知とメールは送信されません。',
+    'queue' => 'バックグラウンド処理',
+    'queue_ok' => '待機中：:count',
+    'queue_failed' => '失敗：:count',
+    'backup' => '最終バックアップ',
+    'backup_none' => 'まだありません。毎晩3:30に実行されます。',
+    'backup_now' => '今すぐバックアップ',
+    'backup_done' => 'バックアップしました。',
+    'backup_failed' => 'バックアップに失敗しました。詳細はログを確認してください。',
+    'database' => 'データベース',
+    'errors' => 'エラー',
+    'errors_none' => '未解決のエラーはありません。',
+    'error_count' => ':count回',
+    'error_last' => '最終：:time',
+    'error_resolve' => '解決済み',
+    'error_resolved' => '解決済みにしました。再発した場合はお知らせします。',
+];

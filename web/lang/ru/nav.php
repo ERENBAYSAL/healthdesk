@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'role_patient' => 'Пациент',
+    'role_doctor' => 'Врач',
+    'role_admin' => 'Админ',
+    'trash' => 'Корзина',
+    'reviews' => 'Отзывы',
+    'panel' => 'Панель',
+    'health_profile' => 'Медицинский профиль',
+    'quick_assessment' => 'Быстрая оценка',
+    'our_doctors' => 'Наши врачи',
+    'book_appointment' => 'Записаться',
+    'medical_records' => 'Медицинская история',
+    'weekly_calendar' => 'Недельный график',
+    'my_availability' => 'Моя доступность',
+    'patients' => 'Пациенты',
+    'doctors' => 'Врачи',
+    'appointments' => 'Приёмы',
+    'profile' => 'Профиль',
+    'logout' => 'Выйти',
+    'theme_toggle' => 'Светлая / тёмная тема',
+    'staff' => 'Персонал',
+    'role_staff' => 'Сотрудник',
+];
