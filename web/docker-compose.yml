@@ -1,0 +1,89 @@
+# YALNIZCA YEREL GELISTIRME / DEMO. Canli ortam icin degildir (parolalar bilerek basittir, kapilar yalnizca bu bilgisayara aciktir).
+name: healthdesk
+
+x-app: &app
+  image: healthdesk-app
+  restart: unless-stopped
+  volumes:
+    - app-storage:/var/www/html/storage
+
+x-env: &env
+  APP_ENV: local
+  APP_URL: http://localhost:8090
+  APP_LOCALE: tr
+  DB_CONNECTION: mysql
+  DB_HOST: db
+  DB_PORT: 3306
+  DB_DATABASE: healthdesk
+  DB_USERNAME: healthdesk
+  DB_PASSWORD: healthdesk-yerel
+  MAIL_MAILER: smtp
+  MAIL_HOST: mailpit
+  MAIL_PORT: 1025
+  QUEUE_CONNECTION: database
+  QUEUE_VIA_SCHEDULER: "false"
+  PHP_CLI_SERVER_WORKERS: 4
+
+services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: root-yerel
+      MYSQL_DATABASE: healthdesk
+      MYSQL_USER: healthdesk
+      MYSQL_PASSWORD: healthdesk-yerel
+    ports:
+      - "127.0.0.1:3308:3306"
+    volumes:
+      - db-data:/var/lib/mysql
+      - ./docker/mysql/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -proot-yerel --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  app:
+    <<: *app
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment: *env
+    command: ["php", "artisan", "serve", "--host=0.0.0.0", "--port=8000", "--no-reload"]
+    ports:
+      - "127.0.0.1:8090:8000"
+    healthcheck:
+      test: ["CMD-SHELL", "php -r 'exit(@file_get_contents(\"http://127.0.0.1:8000/up\") === false ? 1 : 0);'"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+
+  worker:
+    <<: *app
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      <<: *env
+      PRIMARY: "0"
+    command: ["php", "artisan", "queue:work", "--tries=3", "--backoff=60", "--max-time=3600"]
+
+  scheduler:
+    <<: *app
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      <<: *env
+      PRIMARY: "0"
+    command: ["php", "artisan", "schedule:work"]
+
+  mailpit:
+    image: axllent/mailpit
+    ports:
+      - "127.0.0.1:8026:8025"
+
+volumes:
+  db-data:
+  app-storage:
