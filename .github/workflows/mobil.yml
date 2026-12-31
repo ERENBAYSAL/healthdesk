@@ -1,0 +1,36 @@
+name: Mobil testleri
+
+on:
+  push:
+    branches: [main]
+    paths: ['mobil/**', '.github/workflows/mobil.yml']
+  pull_request:
+    paths: ['mobil/**', '.github/workflows/mobil.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: mobil
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.44.1'
+          cache: true
+
+      - run: flutter pub get
+
+      - run: flutter analyze --no-fatal-infos
+
+      - run: flutter test
