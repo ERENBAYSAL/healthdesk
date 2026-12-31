@@ -1,0 +1,4 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"
+#include "Generated.xcconfig"
+// Kişisel imza ayarı (git dışında): DEVELOPMENT_TEAM = ...
+#include? "Signing.xcconfig"
